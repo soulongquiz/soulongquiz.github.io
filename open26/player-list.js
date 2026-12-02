@@ -3,7 +3,6 @@ const players = [
   { name: 'Paul-Arthur Valet', country: 'France', emaNumber: '04990106', hasPaid: 'Yes' },
   { name: 'Alexandre Dauriac', country: 'France', emaNumber: '04530002', hasPaid: 'Yes' },
   { name: 'Julien Fouques', country: 'France', emaNumber: '04160081', hasPaid: 'Yes' },
-  { name: 'Pierric Willemet', country: 'France', emaNumber: '04310040', hasPaid: 'Yes' },
   { name: 'Loup Francineau', country: 'France', emaNumber: '04580033', hasPaid: 'Yes' },
   { name: 'Matthias Moyon', country: 'France', emaNumber: '04690010', hasPaid: 'Yes' },
   { name: 'Anthony Barbier', country: 'France', emaNumber: '04690008', hasPaid: 'Yes' },
