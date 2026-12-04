@@ -49,7 +49,7 @@ const players = [
   { name: 'Guillaume Vincent', country: 'France', emaNumber: '04530026', hasPaid: 'Yes' },
   { name: 'Hoi Hong Chan', country: 'United Kingdom', emaNumber: '11000134', hasPaid: 'Yes' },
   { name: 'Yuta Takayanagi', country: 'Switzerland', emaNumber: '', hasPaid: 'No' },
-  { name: 'Wing Hei Lam', country: 'United Kingdom', emaNumber: '10990156', hasPaid: 'No' }
+  { name: 'Wing Hei Lam', country: 'United Kingdom', emaNumber: '10990156', hasPaid: 'Yes' }
 
 ];
 
@@ -63,7 +63,6 @@ const examRefereePlayers = [
     { name: 'Lilian Billod', country: 'France', emaNumber: '04670001', hasPaid: 'No' },
     { name: 'Dario Moed', country: 'France', emaNumber: '04530004', hasPaid: 'Yes' },
     { name: 'Sasha Fourmage', country: 'France', emaNumber: '04530015', hasPaid: 'No' },
-    { name: 'Guillaume Aubut', country: 'France', emaNumber: '04530003', hasPaid: 'No' },
     { name: 'Kevin Chau', country: 'France', emaNumber: '04240014', hasPaid: 'No' },
     { name: 'Fabien Francois', country: 'France', emaNumber: '04990118', hasPaid: 'No' },
     { name: 'Caroline Dupuis', country: 'France', emaNumber: '04580006', hasPaid: 'No' },
@@ -72,7 +71,6 @@ const examRefereePlayers = [
     { name: 'François Zhao', country: 'France', emaNumber: '04160181', hasPaid: 'No' },
     { name: 'Cameron Hochberg', country: 'France', emaNumber: '04040214', hasPaid: 'No' },
     { name: 'Tomeow Liu', country: 'France', emaNumber: '04160183', hasPaid: 'Yes' },
-    { name: 'Caitlin Seltrecht', country: 'France', emaNumber: '04690004', hasPaid: 'No' },
     { name: 'Devi Steck', country: 'Switzerland', emaNumber: '16000029', hasPaid: 'No' },
     { name: 'Qiao Wang', country: 'Germany', emaNumber: '', hasPaid: 'No' },
     { name: 'Zhexi Zhao', country: 'Spain', emaNumber: '10990156', hasPaid: 'No' }
