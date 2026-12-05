@@ -49,7 +49,7 @@ const players = [
   { name: 'Guillaume Vincent', country: 'France', emaNumber: '04530026', hasPaid: 'Yes' },
   { name: 'Hoi Hong Chan', country: 'United Kingdom', emaNumber: '11000134', hasPaid: 'Yes' },
   { name: 'Yuta Takayanagi', country: 'Switzerland', emaNumber: '', hasPaid: 'No' },
-  { name: 'Wing Hei Lam', country: 'United Kingdom', emaNumber: '10990156', hasPaid: 'Yes' }
+  { name: 'Wing Hei Lam', country: 'United Kingdom', emaNumber: '11000168', hasPaid: 'Yes' }
 
 ];
 
