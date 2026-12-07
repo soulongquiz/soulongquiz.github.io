@@ -41,14 +41,11 @@ const players = [
   { name: 'Joey (Zhiyu) Zheng', country: 'Ireland', emaNumber: '26000016', hasPaid: 'Yes' },
   { name: 'Devi Steck', country: 'Switzerland', emaNumber: '16000029', hasPaid: 'Yes' },
   { name: 'Hugues Motte', country: 'France', emaNumber: '04530016', hasPaid: 'Yes' },
-  { name: 'Nina Popławska-Lima', country: 'Poland', emaNumber: '19000071', hasPaid: 'No' },
-  { name: 'Sergio Matos Lima', country: 'Portugal', emaNumber: '12990014', hasPaid: 'No' },
   { name: 'Dominik Jarno', country: 'Poland', emaNumber: '19000035', hasPaid: 'Yes' },
   { name: 'Caitlin Seltrecht', country: 'France', emaNumber: '04690004', hasPaid: 'Yes' },
   { name: 'Anne Royet', country: 'France', emaNumber: '04090098', hasPaid: 'Yes' },
   { name: 'Guillaume Vincent', country: 'France', emaNumber: '04530026', hasPaid: 'Yes' },
   { name: 'Hoi Hong Chan', country: 'United Kingdom', emaNumber: '11000134', hasPaid: 'Yes' },
-  { name: 'Yuta Takayanagi', country: 'Switzerland', emaNumber: '', hasPaid: 'No' },
   { name: 'Wing Hei Lam', country: 'United Kingdom', emaNumber: '11000168', hasPaid: 'Yes' }
 
 ];
