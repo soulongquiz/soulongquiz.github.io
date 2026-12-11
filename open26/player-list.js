@@ -69,7 +69,7 @@ const examRefereePlayers = [
     { name: 'Cameron Hochberg', country: 'France', emaNumber: '04040214', hasPaid: 'No' },
     { name: 'Tomeow Liu', country: 'France', emaNumber: '04160183', hasPaid: 'Yes' },
     { name: 'Devi Steck', country: 'Switzerland', emaNumber: '16000029', hasPaid: 'No' },
-    { name: 'Qiao Wang', country: 'Germany', emaNumber: '', hasPaid: 'No' },
+    { name: 'Qiao Wang', country: 'Germany', emaNumber: '05000099', hasPaid: 'No' },
     { name: 'Zhexi Zhao', country: 'Spain', emaNumber: '10990156', hasPaid: 'No' },
     { name: 'Selim Tlatli', country: 'France', emaNumber: '04690009', hasPaid: 'No' }
 
